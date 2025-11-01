@@ -1,0 +1,57 @@
+body{
+    background-color: #1f2937;
+    margin: 40px 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    color: white;
+}
+h1{
+    color: white ; 
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
+.h1-green{
+    color: #4adf86;
+
+}
+h4{
+    font-weight: lighter;
+    margin: 0 0 40px 0;
+    color:#d5d4d8;
+}
+button{
+    margin: 0 0 30px 0 ;
+    color: white ;
+    background-color: #10b981;
+    border: none ;
+    border-radius: 3px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: ease all 0.3s;
+    
+}
+button:hover{
+    color: #10b981;
+    background-color: white;
+}
+hr{
+    height: 0.0001px;
+    margin-bottom: 30px;
+}
+.password-btn{
+    display: flex;
+    gap:100px;
+}
+.btn{
+    padding: 5px 0;
+    background-color: #273549;
+    width: 200px;
+    height: 25px;
+    border-radius: 3px;
+    text-align: center;
+    color: #55f68e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
